@@ -1,0 +1,32 @@
+.profile-page {
+    @apply flex flex-col py-[80px] sm:py-[120px] gap-16 px-2 sm:w-1/2
+}
+
+.profile-title-container {
+    @apply h-fit p-4 bg-[#334dea] rounded-[20px] justify-start items-center gap-4 inline-flex
+}
+
+.profile-img {
+    @apply border-2 border-white rounded-[20px] bg-black
+}
+
+.profile-title {
+    @apply flex flex-col gap-4
+}
+
+.profile-name {
+    @apply flex text-white text-lg font-normal uppercase
+}
+
+.profile-email {
+    @apply flex text-white text-base font-semibold font-['Inter']
+}
+
+.profile-leave-btn {
+    @apply flex w-full h-fit p-2 rounded-[20px] bg-[#334dea] text-white justify-center
+}
+.data-open {
+    @apply h-28 bg-[#334dea] duration-300 p-4 rounded-[20px] justify-start  flex cursor-pointer
+}.data-close {
+    @apply h-14  bg-[#334dea] duration-300 p-4 rounded-[20px] justify-start  flex cursor-pointer
+}

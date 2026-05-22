@@ -1,0 +1,41 @@
+import './basket.css'
+import {useContext} from "react";
+import {BasketContext} from "../../../context/BasketContext/BasketContext.tsx";
+import {BasketContextType} from "../../../context/BasketContext/BasketContext.types.ts";
+
+const Basket = () => {
+    const {clearBasket, handleOpenBasket, openBasket} = useContext(BasketContext) as BasketContextType
+    return (
+        <div className={openBasket ? "basket-container" : "hidden"}>
+            <div className="basket">
+                    <div className="basket-title">
+                        <div className={"basket-title-text"}>Корзина</div>
+                        <button onClick={clearBasket}
+                                className="h-14 px-8 bg-[#334dea]  rounded-[50px] justify-center items-center gap-2.5 inline-flex">
+                            <div className="text-white text-base font-bold font-['Arial'] uppercase">Удалить все</div>
+                        </button>
+                        <div className="basket-close-btn" onClick={handleOpenBasket}>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                 xmlns="http://www.w3.org/2000/svg">
+                                <g id="close_FILL0_wght400_GRAD0_opsz24 (2) 1">
+                                    <path id="Vector"
+                                          d="M12.0008 13.3998L7.10078 18.2998C6.91745 18.4831 6.68411 18.5748 6.40078 18.5748C6.11745 18.5748 5.88411 18.4831 5.70078 18.2998C5.51745 18.1165 5.42578 17.8831 5.42578 17.5998C5.42578 17.3165 5.51745 17.0831 5.70078 16.8998L10.6008 11.9998L5.70078 7.0998C5.51745 6.91647 5.42578 6.68314 5.42578 6.3998C5.42578 6.11647 5.51745 5.88314 5.70078 5.6998C5.88411 5.51647 6.11745 5.4248 6.40078 5.4248C6.68411 5.4248 6.91745 5.51647 7.10078 5.6998L12.0008 10.5998L16.9008 5.6998C17.0841 5.51647 17.3174 5.4248 17.6008 5.4248C17.8841 5.4248 18.1174 5.51647 18.3008 5.6998C18.4841 5.88314 18.5758 6.11647 18.5758 6.3998C18.5758 6.68314 18.4841 6.91647 18.3008 7.0998L13.4008 11.9998L18.3008 16.8998C18.4841 17.0831 18.5758 17.3165 18.5758 17.5998C18.5758 17.8831 18.4841 18.1165 18.3008 18.2998C18.1174 18.4831 17.8841 18.5748 17.6008 18.5748C17.3174 18.5748 17.0841 18.4831 16.9008 18.2998L12.0008 13.3998Z"
+                                          fill="#141414"/>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                    <div
+                        className="w-full h-[104px] px-8 py-6 bg-[#131313] rounded-bl-[20px] shadow-[3px_-3px_35.900001525878906px_0px_rgba(0,0,0,0.08)] justify-start items-start gap-2 inline-flex">
+                        <div
+                            className="cursor-pointer grow shrink basis-0 h-14 px-8 bg-[#334dea] rounded-[50px] border-2 border-[#334dea] justify-center items-center gap-2.5 flex">
+                            <div className="text-white text-base font-bold font-['Arial'] uppercase">Оформить заказ
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+    );
+};
+
+export default Basket;

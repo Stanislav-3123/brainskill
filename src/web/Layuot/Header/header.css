@@ -1,0 +1,20 @@
+.header-container {
+    @apply sm:w-[1280px] w-full sm:h-[88px] p-4 bg-[#131313] rounded-bl-[20px] rounded-br-[20px] justify-between items-center inline-flex h-16 px-4 py-2 sm:px-4 sm:py-0
+    text-white sm:text-base font-semibold uppercase text-sm fixed top-0 z-20
+}
+
+.header-links {
+    @apply flex items-center gap-2 sm:gap-4 flex-row-reverse
+}
+
+.enter-link {
+    @apply flex sm:h-14  h-12 px-4 rounded-[50px] border-2 border-[#334dea] justify-center items-center duration-300 sm:hover:bg-[#334dea]
+}
+
+.basket-link {
+    @apply flex w-12 h-12 sm:w-14 sm:h-14 bg-[#334dea] rounded-[50px] justify-center items-center sm:hover:shadow-[4px_4px_0px_0px_rgba(255,255,255,1.00)] cursor-pointer
+}
+
+.courses-link {
+    @apply flex  h-12 px-4 sm:h-14 rounded-[50px] border-2 border-[#334dea] justify-center items-center duration-300 sm:hover:bg-[#334dea]
+}

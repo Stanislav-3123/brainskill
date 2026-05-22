@@ -1,0 +1,85 @@
+.article_card {
+    @apply w-[260px] h-auto p-6 bg-white rounded-[20px] shadow flex-col justify-center items-start gap-8 inline-flex
+}
+
+.article_card_icon {
+    @apply w-12 h-12 rounded-[20px] justify-center items-center gap-2.5 inline-flex
+}
+
+.article_card_text {
+    @apply w-[212px] text-lg font-bold font-['Inter'] leading-[28.80px]
+}
+
+.course_card {
+    @apply w-full h-fit p-6 sm:w-[368px] sm:h-fit sm:p-8 rounded-[20px] flex-col justify-between items-start inline-flex bg-[#334dea] gap-2
+    cursor-pointer
+}
+
+.course_card_titles {
+    @apply sm:w-[304px] sm:h-20 w-[280px] h-[77px] flex-col justify-start items-start gap-2 inline-flex
+}
+
+.course_card_title {
+    @apply text-[#131313] text-[28px] font-semibold font-['Inter'] leading-[28.80px] text-center w-full
+}
+
+.course_card_duration {
+    @apply  text-xs font-normal font-['Inter']
+}
+
+.course_card_advantage {
+    @apply fill-white text-white text-[10px] font-bold font-['Inter'] w-[137px] h-5 px-2 py-1 rounded-[50px] justify-center items-center gap-0.5 inline-flex
+}
+
+.course_card_free_tag {
+    @apply  text-sm font-bold font-['Unbounded'] w-[131px] h-[33px] px-4 py-2 rounded-[50px] border border-black border-opacity-20 justify-center items-center inline-flex
+}
+
+.course_card_free_icon {
+    @apply w-16 h-16  text-white text-xs font-bold font-['Unbounded'] leading-tight
+}
+
+.course_card_free {
+    @apply w-[280px] h-16 justify-between items-end inline-flex sm:w-[304px]
+}
+
+.course_card_price {
+    @apply w-[280px] h-16 justify-between items-end inline-flex sm:w-[304px] text-[#131313] text-lg font-bold font-['Unbounded'] leading-[28.80px]
+}
+.course_description_title {
+    @apply text-[#131313] text-lg font-semibold font-['Inter'] leading-[28.80px]
+}
+.course_description {
+    @apply text-[#3f3f3f] text-base font-normal font-['Inter']
+}
+.course_card_details {
+    @apply w-28 h-12 flex-col justify-start items-start inline-flex
+}
+
+.course_card_details_price_paid {
+    @apply w-28 h-[29px] justify-start items-start gap-0.5 inline-flex
+}
+
+.course_card_details_discount_price {
+    @apply  text-lg font-bold font-['Unbounded'] leading-[28.80px]
+}
+
+.course_card_price_currency {
+    @apply  text-[11px] font-bold font-['Unbounded'] leading-[17.60px]
+}
+
+.course_card_old_price {
+    @apply  text-xs font-normal font-['Inter'] line-through leading-tight
+}
+
+.course_card_details_price {
+    @apply w-16 h-16  text-white text-xs font-bold font-['Unbounded'] leading-tight
+}
+
+.course_article_card {
+    @apply sm:text-lg  sm:leading-[28.80px] text-background_dark text-base font-semibold font-['Inter'] leading-relaxed sm:w-[368px] sm:h-[472px] sm:rounded-[40px] w-[300px] h-[402px] p-4 bg-white rounded-[28px] flex-col justify-start items-end gap-[25px] inline-flex
+}
+
+.img_wrapper {
+    @apply w-[268px] h-[186px] relative bg-zinc_three rounded-[40px] sm:w-[336px] sm:h-[247px]
+}

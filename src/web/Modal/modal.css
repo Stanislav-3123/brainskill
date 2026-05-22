@@ -1,0 +1,12 @@
+.pay-modal {
+    @apply fixed bg-black/40 w-full h-screen flex flex-col items-center justify-center top-0 left-0 z-50
+}
+.pay-modal-container {
+    @apply flex flex-col items-center justify-center gap-6 p-8 bg-white rounded-[20px] relative
+}
+.pay-modal-title {
+    @apply text-2xl font-bold leading-loose text-black
+}
+.return-modal-btn {
+    @apply absolute sm:top-0 top-[-50px] sm:left-[-50px] left-4 bg-white rounded-[100px] cursor-pointer
+}

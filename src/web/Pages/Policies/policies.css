@@ -1,0 +1,6 @@
+.policies-page {
+    @apply flex my-[100px] w-full bg-white p-8 flex-col gap-4
+}
+.prikaz {
+    @apply text-end justify-end self-end items-end flex
+}

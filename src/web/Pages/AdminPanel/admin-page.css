@@ -1,0 +1,17 @@
+.admin-page {
+    @apply flex py-[80px] sm:py-[100px] flex-col w-full
+}
+.add-course-form {
+    @apply flex flex-col gap-4 w-full justify-center px-2
+}
+.add-course-title {
+    @apply flex text-white text-lg font-normal  uppercase text-center
+}
+.add-course-form {
+    input {
+        @apply rounded-[20px] h-14 p-4
+    }
+}
+.add-course-btn {
+    @apply flex items-center justify-center rounded-[20px] bg-[#334dea] h-14 text-white
+}

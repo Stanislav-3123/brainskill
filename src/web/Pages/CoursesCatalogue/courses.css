@@ -1,0 +1,157 @@
+.courses-catalogue-page {
+    @apply flex flex-col sm:py-[180px] py-[80px] gap-[64px] px-2 w-full
+}
+.catalog-title-container {
+    @apply flex flex-col gap-4
+}
+.items-wrap {
+    position: relative;
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    gap: 20px;
+}
+.items-wrap:before,
+.items-wrap:after {
+    height: 100%;
+    top: 0;
+    width: 10%;
+    position: absolute;
+    z-index: 1;
+    pointer-events: none;
+}
+.items-wrap:before {
+    left: 0;
+    background: linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 1) 0%,
+            rgba(255, 255, 255, 0) 100%
+    );
+}
+.items-wrap:after {
+    right: 0;
+    background: linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0) 0%,
+            rgba(255, 255, 255, 1) 100%
+    );
+}
+.items {
+    flex-shrink: 0;
+    display: flex;
+    gap: 30px;
+    counter-reset: item;
+    justify-content: space-around;
+    min-width: 100%;
+}
+.item {
+    flex: 0 0 auto;
+    height: 100px;
+    @media  (max-width: 1024px) {
+        height: 50px;
+    }
+    counter-increment: item;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+    color: #fff;
+    margin: 10px 0;
+    transition: all 0.1s ease-in-out;
+}
+.item:hover {
+    transform: scale(1.25);
+}
+
+.item:before {
+    content: counter(item);
+}
+
+.marquee {
+    animation: scroll 65s linear infinite;
+}
+.reverce {
+    animation-direction: reverse;
+}
+.items-wrap:hover .marquee {
+    animation-play-state: paused;
+    @media (max-width: 1024px) {
+        animation-play-state: running;
+    }
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(calc(-100% - 20px));
+    }
+}
+.course-link {
+    @apply h-[49px] p-4 bg-white rounded-[50px] justify-center items-center gap-2 inline-flex
+    text-[#334dea] text-sm font-semibold font-['Inter']
+}
+.title_links_container_main {
+     @apply flex flex-col gap-4
+}
+.courses-list-container {
+    @apply flex flex-col gap-4 sm:flex-row max-w-[1240px]
+}
+.courses_list {
+    @apply flex flex-col gap-4 justify-between items-center sm:flex-row  sm:flex-wrap sm:w-full
+}
+
+.courses_page {
+    @apply overflow-y-hidden py-[80px] sm:py-[90px] sm:w-[1280px] w-full h-auto p-2 flex-col justify-start items-center gap-16 flex
+}
+
+.courses_list {
+    @apply flex flex-row flex-wrap gap-4 items-center justify-center
+}
+
+.CoursePage {
+    @apply py-[80px] flex flex-col px-2 gap-4 sm:w-[800px] sm:py-[140px]
+}
+
+.course_arrow {
+    @apply w-12 h-12 bg-[#e7e7e7] rounded-[20px] justify-center items-center gap-2.5 inline-flex
+}
+
+.back-btn {
+    @apply flex items-center gap-2
+}
+
+.course-title {
+    @apply text-black text-[32px] font-bold font-['Unbounded']
+}
+
+.course-description-container {
+    @apply px-4 text-[#131313] text-sm font-normal font-['Inter'] leading-snug
+    py-8 bg-[#f2f2f2] rounded-[20px] flex-col justify-start items-start gap-6 inline-flex
+}
+.course-price {
+    @apply text-black text-[26px] font-bold font-['Unbounded']
+}
+.courses-title {
+    @apply sm:h-[560px] w-full sm:w-[1280px] sm:px-8 py-4 sm:py-0 bg-background_dark rounded-[40px] flex-col justify-center items-center gap-8 flex relative
+}
+
+.flash-img {
+    @apply absolute top-[70px] left-[250px] animate-rotate-y hidden sm:block
+}
+
+.idea-img {
+    @apply absolute right-0 animate-bounce duration-500 delay-100 hidden sm:block
+}
+
+.dashed-title {
+    @apply mt-4 sm:hidden
+}
+.buy-btn {
+    @apply w-full h-12 px-6 rounded-[50px] border-2 border-[#334dea] justify-center items-center inline-flex cursor-pointer
+    text-black text-sm font-bold font-['Arial'] uppercase gap-4
+    duration-300 sm:hover:bg-[#334dea] sm:hover:text-white
+}

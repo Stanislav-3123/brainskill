@@ -1,0 +1,106 @@
+.main-page {
+    @apply sm:w-[1280px] w-full sm:py-[90px] py-20 px-2
+    flex flex-col gap-16 sm:gap-[160px] items-center justify-center
+}
+
+.main-title {
+    @apply justify-center text-center flex flex-row flex-wrap relative w-full text-white text-5xl
+    font-normal uppercase sm:text-[86px] sm:pt-[150px] sm:pb-[100px]
+}
+
+.blue-span-up {
+    @apply h-[99px] w-fit p-5 origin-top-left rotate-[-1.58deg] bg-[#334dea] rounded-[20px] justify-center items-center sm:h-[146px]
+}
+
+.blue-span-down {
+    @apply rotate-[1.20deg]  w-fit p-5 origin-top-left  bg-[#334dea] rounded-[20px] justify-center items-center h-fit
+}
+
+.popular-courses-link {
+    @apply flex gap-2 sm:h-14 h-12 pl-6 sm:pl-8 pr-4 bg-[#334dea] rounded-[50px] justify-center
+    items-center w-fit text-white text-base font-semibold  uppercase
+    sm:hover:shadow-[4px_4px_0px_0px_rgba(255,255,255,1.00)] duration-300
+}
+
+.popular-courses-container {
+    @apply flex flex-col sm:flex-row sm:gap-8 gap-6
+}
+
+.popular-courses-title {
+    @apply text-white sm:text-5xl text-[32px] font-normal uppercase relative w-fit
+}
+
+.popular-courses-description {
+    @apply text-white text-lg font-normal font-['Inter'] leading-[28.80px]
+    sm:text-2xl sm:leading-[38.40px]
+}
+
+.smile-icon {
+    @apply absolute bottom-0 right-[20px]
+}
+
+.popular-courses-info {
+    @apply flex flex-col gap-6 sm:gap-8 sm:items-start sm:justify-center sm:w-1/2
+}
+
+.popular-courses-types {
+    @apply sm:w-[624px] sm:h-[548px] h-[349px] pl-[42px] pr-[41.77px] pb-[7.77px] bg-[#334dea] rounded-[32px]
+    justify-center items-center flex-col flex relative
+}
+
+.rotate {
+    @apply h-full flex flex-col justify-center items-center duration-300 rotate-[-45deg]
+}
+
+.goal-title {
+    @apply text-[#334dea] text-[32px] font-normal uppercase sm:text-5xl
+}
+
+.goal-description {
+    @apply text-white text-lg font-normal font-['Inter'] leading-[28.80px] sm:leading-[38.40px] sm:text-2xl
+}
+
+.goal-description-container {
+    @apply flex flex-col gap-8 sm:w-1/2
+}
+
+.slider-container {
+    @apply items-start sm:w-[1280px] flex flex-row gap-2 sm:gap-8 h-auto w-[344px] overflow-y-hidden
+
+}
+
+.contact-form-container {
+    @apply flex flex-col gap-8 w-full pb-[90px] px-2
+}
+
+.contact-form-title {
+    @apply relative text-white text-[32px] font-normal uppercase sm:text-5xl sm:w-[600px]
+}
+
+.checkbox-container {
+    @apply border-2 border-white rounded-[20px] h-16 items-center flex px-8  py-4 gap-2 text-white text-sm font-normal font-['Arial'] leading-snug
+}
+
+.submit-button {
+    @apply text-white text-sm font-bold h-[120px] gap-4 px-8 bg-[#334dea] rounded-[20px] justify-center
+    items-center w-full uppercase text-center  cursor-pointer flex
+}
+
+.contact-form {
+    @apply flex flex-col sm:flex-row gap-4 font-['Arial'] leading-snug
+}
+
+.button-and-checkbox {
+    @apply flex flex-col gap-4 sm:flex-col-reverse
+}
+
+.contact-form-input {
+    @apply h-[60px] p-4 bg-white rounded-[20px] justify-start items-center text-[#334dea] placeholder-[#334dea]
+}
+.error-contact-form-input {
+    @apply h-[60px] p-4 bg-white rounded-[20px] justify-start items-center text-red-600 placeholder-red-600 border-4 border-red-500
+}
+
+.contact-form-fields {
+    @apply flex flex-col gap-4 sm:flex-row w-full
+}
